@@ -30,4 +30,4 @@ credited. See `docs/owner-todos.md`.
 
 The laptop's dimensions, its parts, the build script (`src/build.mjs`) and the
 interaction harness (`src/live.js`, `tools/embed-check.mjs`) are
-Copyright (c) 2026 Chen Bin, MIT. See `LICENSE`.
+Copyright (c) 2026 Teo Yu Dong, MIT. See `LICENSE`.

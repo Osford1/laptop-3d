@@ -181,7 +181,7 @@ so a rebuild is not reproducible; nothing has been tested outside Chrome.
 ## Licence and credit
 
 My work — the laptop's geometry in `src/build.mjs`, the controls in `src/live.js`,
-the build script and the check script — is MIT, Copyright (c) 2026 Chen Bin, in
+the build script and the check script — is MIT, Copyright (c) 2026 Teo Yu Dong, in
 `LICENSE`.
 
 The embedded drawing engine is the Anatomy kit by Ryan (@wheresryan22),

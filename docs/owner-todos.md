@@ -24,11 +24,11 @@ Each bullet is: what is needed, why it cannot be settled here, and where.
   the evidence and it can be added; a skill credited without evidence is a false
   claim in the README. Where: README `## Credits`, `CREDITS.md`.
 
-- **The `Copyright (c) 2026 Ryan` line was not changed to Chen Bin.** It is not
+- **The `Copyright (c) 2026 Ryan` line was not changed to Teo Yu Dong.** It is not
   a template line: `src/build.mjs` reads the Anatomy kit's own `LICENSE` file at
   build time and inlines it at the top of every page, and refuses to ship a page
   without it. Overwriting it would strip a notice the MIT licence requires and
-  put a third party's engine under someone else's name. Chen Bin's own copyright
+  put a third party's engine under someone else's name. Teo Yu Dong's own copyright
   was added beside it instead, in both pages and in `LICENSE`. If you want the
   Ryan notice gone, remove the embedded engine, not the notice. Where:
   `LICENSE`, `THIRD-PARTY-NOTICES.md`, `dist/*.html`.
@@ -43,7 +43,7 @@ Each bullet is: what is needed, why it cannot be settled here, and where.
   kept for now because the dimensioned geometry and its commentary are the point
   of the repo. Where: `src/build.mjs`.
 
-- **Confirm `Chen Bin` is the name and spelling for the copyright line.**
+- **Confirm `Teo Yu Dong` is the name and spelling for the copyright line.** **Resolved 2026-12-05: the owner confirmed the name is Teo Yu Dong.**
   Legal attribution. Where: `LICENSE`, README.
 
 - **No Safari or iOS device test, and no screen-reader test.** Every check ran

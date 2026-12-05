@@ -1,7 +1,7 @@
 /**
  * A laptop, turned about the z axis.
  * Built with the anatomy kit's turning engine (skill: creative/anatomy, references/3d.md).
- * Copyright (c) 2026 Chen Bin. MIT. The turning engine this script imports is the kit's, not
+ * Copyright (c) 2026 Teo Yu Dong. MIT. The turning engine this script imports is the kit's, not
  * mine; the laptop's dimensions, parts and controls are mine. See THIRD-PARTY-NOTICES.md.
  *
  * Convention (as asked): the machine stands in the usual x y z frame. With the lid
@@ -419,7 +419,7 @@ const LICENSE_COMMENT = `<!--\n${readFileSync(join(SKILL, "LICENSE"), "utf8").tr
 /* This repo's own notice, beside the kit's above. The two cover different work: the kit's engine
    is Ryan's, the laptop's dimensions, parts and controls are mine. Added as a comment after the
    doctype so that it travels with the page exactly as the kit's notice does. */
-const OWN_COMMENT = `<!--\nA laptop on a turn table — the laptop's dimensions, parts and controls.\nCopyright (c) 2026 Chen Bin. MIT.\nDrawing engine: the Anatomy kit, Copyright (c) 2026 Ryan; its notice is the comment above.\n-->`;
+const OWN_COMMENT = `<!--\nA laptop on a turn table — the laptop's dimensions, parts and controls.\nCopyright (c) 2026 Teo Yu Dong. MIT.\nDrawing engine: the Anatomy kit, Copyright (c) 2026 Ryan; its notice is the comment above.\n-->`;
 
 const body = k.plateHtml({
   // Portfolio framing: no figure numbering, and the prose trimmed to what a visitor needs.
@@ -464,7 +464,7 @@ const page = k
   // kit's licence wherever it is copied to.
   .replace(/<!doctype[^>]*>/i, (doctype) => `${doctype}\n${LICENSE_COMMENT}\n${OWN_COMMENT}`);
 if (!page.includes("Permission is hereby granted")) throw new Error("the kit's licence notice did not reach the built page");
-if (!page.includes("Copyright (c) 2026 Chen Bin")) throw new Error("this repo's own copyright notice did not reach the built page");
+if (!page.includes("Copyright (c) 2026 Teo Yu Dong")) throw new Error("this repo's own copyright notice did not reach the built page");
 mkdirSync(join(ROOT, "dist"), { recursive: true });
 {
   const name = `laptop-${theme}${verify ? "-verify" : ""}.html`;
